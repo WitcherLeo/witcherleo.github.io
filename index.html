@@ -1,1 +1,196 @@
-<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>VBlog</title><link href=/static/css/app.1077e829fd342432c1b756f43e0c6040.css rel=stylesheet></head><body style="margin: 0px"><div id=app></div><script type=text/javascript src=/static/js/manifest.2ae2e69a05c33dfc65f8.js></script><script type=text/javascript src=/static/js/vendor.d5ced11d648e0dba51c8.js></script><script type=text/javascript src=/static/js/app.a26fa060bae1d6cc4fcb.js></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Curriculum Vitae - Replace with Your Name</title>
+  <style>
+    /* Responsive and printable CV style */
+    :root{--bg:#f7f7f7;--card:#ffffff;--accent:#0b66c3;--muted:#666}
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:var(--bg);color:#111;-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:28px auto;padding:28px;background:var(--card);box-shadow:0 6px 30px rgba(16,24,40,.06);border-radius:8px}
+    header{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+    .avatar{width:120px;height:120px;border-radius:8px;background:#eee;flex:0 0 120px;overflow:hidden}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .header-info{flex:1;min-width:0}
+    h1{margin:0;font-size:28px;word-break:break-word}
+    .meta{color:var(--muted);margin-top:6px;font-size:14px;word-break:break-word}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:28px;margin-top:22px;align-items:start}
+    .section{margin-bottom:18px}
+    h2{font-size:16px;margin:0 0 10px 0;color:var(--accent)}
+    ul{padding-left:18px;margin:6px 0}
+    .paper{margin-bottom:10px}
+    .paper-title{font-weight:600}
+    .muted{color:var(--muted);font-size:13px}
+    .aside{padding:14px;border-left:1px solid #eee}
+    .download{display:inline-block;margin-top:8px;padding:8px 12px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+
+    /* Link icon styles */
+    .link-list{display:flex;flex-direction:column;gap:8px}
+    .link-item{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none}
+    /* Ensure local image icons (including user-provided acl.svg) scale and render correctly */
+    .link-item img{width:18px;height:18px;flex:0 0 18px;display:inline-block;object-fit:contain}
+    .link-item svg{width:18px;height:18px;flex:0 0 18px;display:inline-block}
+    .link-item:hover{opacity:0.9}
+    @media (max-width:420px){.link-item svg{width:16px;height:16px}}
+
+    /* Medium screens */
+    @media (max-width:1000px){
+      .container{padding:22px}
+      .grid{grid-template-columns:1fr 300px;gap:20px}
+      .avatar{width:100px;height:100px;flex:0 0 100px}
+      h1{font-size:24px}
+    }
+
+    /* Small screens */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr;}
+      .aside{border-left:none;border-top:1px solid #eee;padding-top:14px}
+      header{align-items:flex-start}
+      .avatar{width:88px;height:88px;flex:0 0 88px;margin-bottom:8px}
+      h1{font-size:20px}
+      .meta{font-size:13px}
+      .container{margin:12px;padding:18px}
+      .download{display:inline-block;margin-top:6px}
+    }
+
+    /* Very small devices */
+    @media (max-width:420px){
+      .avatar{width:72px;height:72px;flex:0 0 72px}
+      h1{font-size:18px}
+      .meta{font-size:12px}
+      .container{padding:14px}
+      ul{padding-left:16px}
+    }
+
+    /* Print styles */
+    @media print{
+      body{background:#fff}
+      .container{box-shadow:none;border-radius:0;margin:0;padding:12mm}
+      a[href]:after{content:''}
+      .download{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">
+        <!-- placeholder photo: replace with /static/img/yourphoto.png -->
+        <img src="/static/img/Leo.jpg" alt="photo">
+      </div>
+      <div class="header-info">
+        <h1>Weihong Du</h1>
+        <div class="meta">Research Interest: Autonomous Agents / Procedure Automation / Knowledge Graph</div>
+        <div class="meta">School of Computer Science, Sichuan University</div>
+        <div class="meta">Email: duweihong@stu.scu.edu.cn</div>
+<!--        <a class="download" href="#">Download CV (PDF)</a>-->
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="section">
+          <h2>Profile</h2>
+          <p class="muted">PhD student at the School of Computer Science, Sichuan University, advised by Prof. Wenqiang Lei.
+            My research focuses on natural language processing, LLM agents, and knowledge engineering, with the objective of enabling automation of complex real-world procedures and workflows.
+            I am particularly interested in planning for complex tasks, game agents and multi-agent systems, skill acquisition for intelligent agents, and the application of structured knowledge to improve agent reasoning and robustness.</p>
+        </section>
+
+        <section class="section">
+          <h2>Education</h2>
+          <ul>
+            <li>Bachelor of Science in Computer Science and Technology — Sichuan University, 2018–2022</li>
+            <li>Master of Science in Computer Science and Technology — Sichuan University, 2022–2024 · Advisor: Anthony (Tony) G. Cohn</li>
+            <li>PhD in Computer Science and Technology — Sichuan University, 2024–Present · Advisor: Wenqiang Lei</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Publications</h2>
+          <!-- Replace the sample entries below with your papers: title, authors, venue, year, link (if any) -->
+          <div class="paper">
+            <div class="paper-title">BAR: A Backward Reasoning based Agent for Complex Minecraft Tasks</div>
+            <div class="muted"><strong>Weihong Du</strong>, Wenrui Liao, Binyu Yan, Hongru Liang, Anthony G Cohn, Wenqiang Lei, ACL, 2025 · <a href="https://arxiv.org/pdf/2505.14079?">PDF</a></div>
+<!--            <div>One-sentence summary of the contribution to help reviewers quickly understand the work.</div>-->
+          </div>
+          <div class="paper">
+            <div class="paper-title">Paged: A benchmark for procedural graphs extraction from documents</div>
+            <div class="muted"><strong>Weihong Du</strong>, Wenrui Liao, Hongru Liang, Wenqiang Lei, ACL, 2024 · <a href="https://arxiv.org/pdf/2408.03630">PDF</a></div>
+<!--            <div>One-sentence summary.</div>-->
+          </div>
+          <div class="paper">
+            <div class="paper-title">CARE: A Clue-guided Assistant for CSRs to Read User Manuals</div>
+            <div class="muted"><strong>Weihong Du</strong>, Jia Liu, Zujie Wen, Dingnan Jin, Hongru Liang, Wenqiang Lei, ACL, 2024 · <a href="https://arxiv.org/pdf/2408.03633?">PDF</a></div>
+<!--            <div>One-sentence summary.</div>-->
+          </div>
+          <div class="paper">
+            <div class="paper-title">Knowing-how & Knowing-that: A New Task for Machine Comprehension of User Manuals</div>
+            <div class="muted">Hongru Liang, Jia Liu, <strong>Weihong Du</strong>, Dingnan Jin, Wenqiang Lei, Zujie Wen, Jiancheng Lv, ACL, 2023 · <a href="https://arxiv.org/pdf/2306.04187">PDF</a></div>
+<!--            <div>One-sentence summary.</div>-->
+          </div>
+<!--          <p class="muted">Tip: list up to 5 most relevant or important papers, ordered by year or significance.</p>-->
+        </section>
+
+        <section class="section">
+          <h2>Projects & Experience</h2>
+          <ul>
+            <li><strong>Key R&D Project / National Key R&D Program</strong> — Ministry of Science and Technology, Project No. 2022YFC3301503 · Research on supervision and prediction techniques for important case-handling nodes based on event chains (2022-10-01 – 2025-09-30)</li>
+            <li><strong>General Program</strong> — National Natural Science Foundation of China (NSFC), Project No. 62272330 · Research on conversational question answering systems for complex heterogeneous data (2023-01-01 – 2026-12-31)</li>
+            <li><strong>NSFC Joint Fund</strong> — National Natural Science Foundation of China, Project No. U24A20328-LH · Research on domain-knowledge-guided multimodal large-model learning and reasoning techniques (2025-01-01 – 2028-12-31)</li>
+            <li><strong>Young Scientists Fund (Category C)</strong> — National Natural Science Foundation of China (NSFC), Project No. 62206191 · Research on music text representation learning based on multi-source information fusion (2023-01-01 – 2025-12-31)</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Skills</h2>
+          <ul>
+            <li>Agent systems & reasoning: Designing and evaluating tool-using agents, chain-of-thought and symbolic–neural hybrid reasoning</li>
+            <li>Data & evaluation: Large-scale data curation, annotation pipelines, synthetic data generation, benchmark design and robustness evaluation</li>
+            <li>Knowledge & graphs: Knowledge graph integration, schema design, knowledge-grounded generation and retrieval</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside class="aside">
+        <section class="section">
+          <h2>Links</h2>
+          <div class="link-list">
+            <a class="link-item" href="https://scholar.google.com/citations?user=lO31shoAAAAJ&hl=zh-TW" target="_blank" rel="noopener noreferrer">
+              <img src="/static/img/icons/google-scholar.ico" alt="Google Scholar" width="18" height="18" style="display:inline-block">
+              <span class="muted">Google Scholar</span>
+            </a>
+            <a class="link-item" href="https://github.com/WitcherLeo" target="_blank" rel="noopener noreferrer">
+              <img src="/static/img/icons/github.ico" alt="GitHub" width="18" height="18" style="display:inline-block">
+              <span class="muted">GitHub</span>
+            </a>
+            <a class="link-item" href="https://www.semanticscholar.org/author/Weihong-Du/2219279771" target="_blank" rel="noopener noreferrer">
+              <img src="/static/img/icons/semanticscholar.ico" alt="Semantic Scholar" width="18" height="18" style="display:inline-block">
+              <span class="muted">Semantic Scholar</span>
+            </a>
+            <a class="link-item" href="https://aclanthology.org/people/w/weihong-du/" target="_blank" rel="noopener noreferrer">
+              <img src="/static/img/icons/acl.svg" alt="ACL Anthology" width="18" height="18" style="display:inline-block">
+              <span class="muted">ACL Anthology</span>
+            </a>
+          </div>
+         </section>
+
+        <section class="section">
+          <h2>Awards & Funding</h2>
+          <ul>
+            <li>National Scholarship — 2020</li>
+            <li>National Scholarship — 2024</li>
+            <li>Changjiang Electric Power Scholarship — 2025</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>More</h2>
+          <p class="muted">Welcome to the Natural Language Processing Laboratory at Sichuan University, where we work together to create the future through technology!</p>
+        </section>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
